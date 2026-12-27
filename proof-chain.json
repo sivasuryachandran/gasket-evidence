@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:49:36Z",
+ "generated_at": "2026-12-27T14:52:42Z",
  "note": "Synthetic data and a demo policy. Evidence is hash-bound; main-branch runs since signing was added are signed with Sigstore keyless (see each run's signature record). Fields missing here were not recorded.",
  "chains": [
   {
